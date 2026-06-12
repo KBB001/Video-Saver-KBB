@@ -32,3 +32,16 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.env
+
+# Node
+node_modules/
+.next/
+out/
+build/
